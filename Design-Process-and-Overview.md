@@ -34,9 +34,17 @@ These were some of the important highlights obtained throughout the user researc
 **3. Ideation**
 We came up with different methods in the ideation phase such as brainstorming, mind mapping and doodling. Before we started on our prototype design, we created rough sketches and wireframes to help develop a concept. Our main motto was to meet the criteria of including both social and mobile computing aspect features by means of usability, and accessibility in our web application. Aesthetics was secondary. 
 
-**4. Prototyping**
+**4. Prototyping and user testing**
 As we progressed through the ideation phase, we started working on creating low-fidelity prototypes. 
 Initially, we used a different software as we had language barrier issues since we were in a diversified group. Once the low-fi was created, we then transferred the data to the most know software, called fig jam, where we have stored the entire design process data collection. 
-We later did the user testing in fig jam with annotations. 
+We later did the user testing in fig jam with annotations. We received some valuable insights both positive and negative. We used think-aloud protocol method to investigate the drawbacks and overcome them in the final prototype. 
+
+**5. Design Development **
+Through the feedback, we implemented changes as we created the final prototype alongside. The aim was to implement the social and mobile features in our application. Through all the research and insights received from the survey's, interviews and observations, we decided on compiling all the data to narrow down on important features necessary to be included in our application. They are as follows:
+Homepage - This is the welcome page, where users are encouraged to log in or sign up, clicking here will take the users to the log in page, provided with a forget password feature which enables the user to reset the password and support quick login through social media apps. By signing up, new users receive a terms and conditions screen, covering up privacy policy.
+Main menu page- Post logging, the users are led to the main interface, where they can access the apps core functionalities or features. The navigation buttons include options to access the community, travel companion matching and personal profile, followed with AR scan feature and local favorites. 
+ 
+
+
 
  
