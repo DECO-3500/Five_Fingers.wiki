@@ -1,5 +1,4 @@
-1. **Introduction **
-**> Purpose of the design/project's goal**
+1**> Purpose of the design/project's goal**
 
 To create a Design prototype, which implements social and mobile computing features within the chosen domain. The domain we chose is Having Fun while Travelling.
  
