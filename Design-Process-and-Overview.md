@@ -22,5 +22,21 @@ Further, we also did some observations through the current applications such as 
 
 Thereafter, we also conducted an online google form surveys by creating a questionnaire in fig jam, a collaborative platform to work in teams and interact well online.
 
+In order to simplify, we created graphical representation through the survey questions to breakdown the data easily. Through the survey we received some useful insights as follows:
+1. People's preferred to visit places to the tourist places and restaurants and cafe were the highest than visiting parks, shopping centers. 
+2. Language barrier issue was observed 50%.
+3. People generally preferred on travelling with friends and family than alone.
+4. There have been safety concerns such as theft crimes raised by 68% of the people. 
+5. Features most wanted in a travel application were personalized travel recommendations and local transportation guides.
+6. 38-44% People wanted to have suggestions for culturally significant or immigrant friendly places.
+These were some of the important highlights obtained throughout the user research.
 
-   
+**3. Ideation**
+We came up with different methods in the ideation phase such as brainstorming, mind mapping and doodling. Before we started on our prototype design, we created rough sketches and wireframes to help develop a concept. Our main motto was to meet the criteria of including both social and mobile computing aspect features by means of usability, and accessibility in our web application. Aesthetics was secondary. 
+
+**4. Prototyping**
+As we progressed through the ideation phase, we started working on creating low-fidelity prototypes. 
+Initially, we used a different software as we had language barrier issues since we were in a diversified group. Once the low-fi was created, we then transferred the data to the most know software, called fig jam, where we have stored the entire design process data collection. 
+We later did the user testing in fig jam with annotations. 
+
+ 
