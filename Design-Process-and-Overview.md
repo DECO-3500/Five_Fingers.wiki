@@ -1,0 +1,26 @@
+1. **Introduction **
+**> Purpose of the design/project's goal**
+
+To create a Design prototype, which implements social and mobile computing features within the chosen domain. The domain we chose is Having Fun while Travelling.
+ 
+**> Context:** Through the domain, Having Fun while Travelling, we researched on the challenges and current problems faced by the users while travelling to other country. Our aim is to bring all the features under one roof, and provide the user a good user experience. 
+
+**2. Research and Discovery**
+> User Research: During the research phase, in order to understand the user needs and behaviors, we conducted interviews, both with a different background, one professional and the other a newly graduate student from the university. Both of them had different interests and opinions about the features a travel application possess. However, some of them were unique which were noted and implemented. Following were the common features we discovered:
+1. Suggestions on the culturally significant sites and local eateries, Fun facts or historical information about different places, more detailed information on cultural sites.
+2. Community based features such as platform where users can share tips, reviews and recommendations regarding a particular place. Also, when travelling solo, especially for backpackers, to connect with other immigrants to gain shared travel experiences. 
+3. Customizable itineraries through suggestion based on user input. 
+These were some of the features taken from the interviews conducted. 
+
+Further, we also did some observations through the current applications such as Travello and Citymapper where we discovered some of the strengths and shortcomings for each. We discovered conclusions after comparing both the applications. They were as follow:
+1. To combine social features such as incorporating networking elements to connect users along with comprehensive tools such as flight booking, and itinerary management by means of Multi-modal navigation.
+2.  Including real time updates by taking inspiration from  City mapper.
+3. Collaborative trip planning by incorporating road trippers planning feature which allows user to collaborate with like minded people and share plans with their companions. 
+4. Offering downloadable maps and itineraries, like Citymapper, thus ensuring the app remains beneficial in places where there is limited internet access.
+5. Unique local recommendations approach by suggesting attractions in the city to enhance users travel experience. 
+6. And above all, maintaining a clear and intuitive user interface like Citymapper and Travello, for a better user experience by avoiding clutter in the web application.
+
+Thereafter, we also conducted an online google form surveys by creating a questionnaire in fig jam, a collaborative platform to work in teams and interact well online.
+
+
+   
