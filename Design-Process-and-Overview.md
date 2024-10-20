@@ -42,7 +42,9 @@ We later did the user testing in fig jam with annotations. We received some valu
 Through the feedback, we implemented changes as we created the final prototype alongside. The aim was to implement the social and mobile features in our application. Through all the research and insights received from the survey's, interviews and observations, we decided on compiling all the data to narrow down on important features necessary to be included in our application. They are as follows:
 Homepage - This is the welcome page, where users are encouraged to log in or sign up, clicking here will take the users to the log in page, provided with a forget password feature which enables the user to reset the password and support quick login through social media apps. By signing up, new users receive a terms and conditions screen, covering up privacy policy.
 Main menu page- Post logging, the users are led to the main interface, where they can access the apps core functionalities or features. The navigation buttons include options to access the community, travel companion matching and personal profile, followed with AR scan feature and local favorites. 
- 
+Throughout the design development process, we came across many challenges such as while coding, requirement to fix bugs. Uploading large files were time consuming. 
+6. Future directions:
+7. Conclusion:
 
 
 
