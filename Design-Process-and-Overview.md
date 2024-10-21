@@ -67,6 +67,9 @@ Team members with student id and respective Work allotments:
 
 
 
-
+| Header 1 | Header 2 | Header 3 |
+|----------|----------|----------|
+| Content 1 | Content 2 | Content 3 |
+| Content 4 | Content 5 | Content 6 |
 
  
