@@ -68,9 +68,13 @@ Team members with student id and respective Work allotments:
 
 
 
-| Header 1 | Header 2 | Header 3 |
-|----------|----------|----------|
-| Content 1 | Content 2 | Content 3 |
-| Content 4 | Content 5 | Content 6 |
+| Name                        | Responsibilities                                                                                 | Student ID |
+|-----------------------------|--------------------------------------------------------------------------------------------------|------------|
+| CHRISTEENA MARY KURISINGAL JOSEPH | Poster, literature reviews, ideations, storyboarding                                              | 48501479   |
+| PARVATHY RAJEEV              | Poster, literature reviews, UX goals, ideation, connection to social and mobile concepts          | 48387945   |
+| MUGDHA PRASAD KAMALAKAR      | Conducting interviews, UI design, creating survey forms and collecting data, analyzing, pitch presentation, ideation | 48520779   |
+| JING ZHANG                   | Design prototype, UX/UI design, coding, user evaluation, survey                                   | 47275849   |
+| XUEYANG WANG                 | Design prototype, UX/UI design, coding, user evaluation, observation                              | 45282964   |
+
 
  
