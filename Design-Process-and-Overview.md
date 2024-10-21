@@ -47,6 +47,8 @@ These were some of the important highlights obtained throughout the user researc
 
 We came up with different methods in the ideation phase such as brainstorming, mind mapping and doodling. Before we started on our prototype design, we created rough sketches and wireframes to help develop a concept. Our main motto was to meet the criteria of including both social and mobile computing aspect features by means of usability, and accessibility in our web application. Aesthetics was secondary. 
 
+
+
 **4. Prototyping and user testing**
 
 As we progressed through the ideation phase, we started working on creating low-fidelity prototypes. 
