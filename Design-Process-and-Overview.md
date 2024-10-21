@@ -1,4 +1,4 @@
-1**> Purpose of the design/project's goal**
+**> Purpose of the design/project's goal**
 
 To create a Design prototype, which implements social and mobile computing features within the chosen domain. The domain we chose is Having Fun while Travelling.
  
@@ -54,6 +54,11 @@ Following are the situations which come under the ethical scope of the project:
 >managing personal relation with other travel companions through flight chat feature. 
 >However, we have no control on the responses, users would be responding to it. Likewise, we are not responsible in any third party services such as payments. Also we do not guarantee on the safety and legal issues.
 
+Standups 
+Through the standups, all the members in the team participated in speaking about their allotted tasks. In week 8, we already conducted data by means of interviews, observations and literature reviews and gained some valuable insights. We then combined all the information collectively and refined as per the features required through the compiled data and created low fidelity prototype in the software called Pixso. We received a formative feedback on implementing more social computing features compared to the mobile one's. 
+In week 10, we had already initiated our prototype by working on the website. We had started working on the creation of local favorites page on our web application, which was discussed during the second stand up. Implementation of new features was done supported with the data collection and the  worked on adding flight chat feature, a social feature as mentioned in our previous feedback. 
+
+Work allotments:
 
 
 
