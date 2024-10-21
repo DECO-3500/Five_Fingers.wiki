@@ -43,7 +43,7 @@ In order to simplify, we created graphical representation through the survey que
 6. 38-44% People wanted to have suggestions for culturally significant or immigrant friendly places.
 These were some of the important highlights obtained throughout the user research.
 
-https://github.com/DECO-3500/Five_Fingers/blob/main/sketching%20.jpg
+![](https://github.com/DECO-3500/Five_Fingers/blob/main/sketching%20.jpg)
 
 
 **3. Ideation**
