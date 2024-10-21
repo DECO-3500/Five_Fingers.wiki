@@ -42,9 +42,20 @@ We later did the user testing in fig jam with annotations. We received some valu
 Through the feedback, we implemented changes as we created the final prototype alongside. The aim was to implement the social and mobile features in our application. Through all the research and insights received from the survey's, interviews and observations, we decided on compiling all the data to narrow down on important features necessary to be included in our application. They are as follows:
 Homepage - This is the welcome page, where users are encouraged to log in or sign up, clicking here will take the users to the log in page, provided with a forget password feature which enables the user to reset the password and support quick login through social media apps. By signing up, new users receive a terms and conditions screen, covering up privacy policy.
 Main menu page- Post logging, the users are led to the main interface, where they can access the apps core functionalities or features. The navigation buttons include options to access the community, travel companion matching and personal profile, followed with AR scan feature and local favorites. 
-Throughout the design development process, we came across many challenges such as while coding, requirement to fix bugs. Uploading large files were time consuming. 
-6. Future directions: There were concerns raised regarding the security and privacy issues, thus, we are planning to creating live location sharing feature with the loved one's while travelling alone. 
-7. Final tradeshow with learnings throughout the course: Throughout the tradeshow, we were able to learn more about our web application and received some valuable insights from peers and examiners. We received comments by the peers on focusing more on the demographics for the application that the target audience will be using it. 
+Throughout the design development process, we came across many challenges such as while coding, requirement to fix bugs. Uploading large files were time consuming.
+ 
+6. Future directions: There were concerns raised regarding the security and privacy issues, thus, we are planning to creating live location sharing feature with the loved one's while travelling alone. We are also planning on providing the language support to eradicate language barrier issue for the users in future. 
+
+7. Final tradeshow with learnings throughout the course: Throughout the tradeshow, we were able to learn more about our web application and received some valuable insights from peers and examiners. We received comments by the peers on focusing more on the demographics for the application that the target audience will be using it.
+
+**Ethical considerations**
+Following are the situations which come under the ethical scope of the project:
+>community engagement 
+>managing personal relation with other travel companions through flight chat feature. 
+>However, we have no control on the responses, users would be responding to it. Likewise, we are not responsible in any third party services such as payments. Also we do not guarantee on the safety and legal issues.
+
+
+
 
 
 
