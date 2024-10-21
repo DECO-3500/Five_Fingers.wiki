@@ -59,7 +59,8 @@ Through the standups, all the members in the team participated in speaking about
 In week 10, we had already initiated our prototype by working on the website. We had started working on the creation of local favorites page on our web application, which was discussed during the second stand up. Implementation of new features was done supported with the data collection and the  worked on adding flight chat feature, a social feature as mentioned in our previous feedback. 
 
 Team members with student id and respective Work allotments:
-1.CHRISTEENA MARY KURISINGAL JOSEPH-Poster/literature reviews/ideations/toryboarding     48501479 
+
+1.CHRISTEENA MARY KURISINGAL JOSEPH-Poster/literature reviews/ideations/storyboarding     48501479 
 2.PARVATHY RAJEEV- Poster/literature reviews/UX goals/ideation/connection to social and mobile concepts                        48387945
 3.MUGDHA PRASAD KAMALAKAR- conducting interviews/UI design/creating survey forms and collecting data and analyzing/pitch presentation/ideation              48520779
 4.JING ZHANG- design prototype/UX/UI design/coding/User evaluation/survey                        47275849  
